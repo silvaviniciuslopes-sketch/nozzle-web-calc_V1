@@ -1,0 +1,1 @@
+Upload all files to Streamlit Cloud. Use app.py as main file.
